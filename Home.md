@@ -37,3 +37,55 @@ experiments, yet requires data series to test models. PlotReader allows
 scientists to obtain the raw data, without bothering the original 
 experimentator.
 
+# Support
+
+If you encounter bugs, or have any questions or comments regarding PlotReader, 
+please use the [Issues](../issues) section.
+
+# Version history
+
+## 1.40 (January 13, 2006)
+
+* Added: settings are remembered across runs (including: marker type/size, colors, text output settings).
+* Added: option to sort points.
+* Added: option to hide image navigator.
+* Changed: less cluttered start-up screen (controls are hidden until image is opened).
+* Changed: slightly more modern toolbar icons.
+* Fixed: scroll bars no longer disappear under certain conditions when opening new image.
+
+## 1.35 (December 10, 2004)
+*Added: caret-based selection of data points.
+*Added: toolbar for common functions (e.g. open, paste, save, copy).
+* Added: option to specify number of decimals used for output.
+* Added: zoom control (to navigator).
+* Added: statusbar now reflects mouse function.
+* Fixed: changes to multiple-point selections through control- and shift-keys now works according to Microsoft Office rules.
+
+## 1.30 (October 16, 2004)
+* Added: navigator-control for easy scrolling.
+* Added: control over output (number formatting, number separator).
+* Added: option to copy data point coordinates to clipboard.
+* Fixed: tab-order of controls is now as expected from user interface.
+* Fixed: no longer crashes when zoom-to-fit is active and PlotReader is minimized.
+
+## 1.25 (September 26, 2004)
+* Added: option to import image from scanner or camera (Windows XP only).
+* Added: option to paste image from clipboard.
+* Added: option to set colors used in PlotReader interface.
+* Added: support for multiple-point selections.
+* Added: support for scrolling image by dragging with mouse button.
+* Added: 'About PlotReader' dialog.
+* Added: MSI-based setup application for PlotReader installation.
+* Changed: default marker type now is 'cross' (previously 'fat cross').
+* Fixed: now supports Windows XP visual styles wherever possible.
+* First publicly released evaluation version.
+
+## 1.10 (August 31, 2004)
+* Added: support for logarithmically scaled axes.
+* Added: full checking of axes calibration (points specified?, coordinates entered?, axes not parallel?, log coordinates positive?), and clear, complete 				warnings if calibration is incorrect.
+
+## 1.01 (August 30, 2004)
+* Changed: axes are now drawn through calibration points, rather than at x=0 and y=0.
+
+## 1.0 (August 30, 2004)
+* First released version.
