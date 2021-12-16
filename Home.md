@@ -54,8 +54,8 @@ please use the [Issues](../issues) section.
 * Fixed: scroll bars no longer disappear under certain conditions when opening new image.
 
 ## 1.35 (December 10, 2004)
-*Added: caret-based selection of data points.
-*Added: toolbar for common functions (e.g. open, paste, save, copy).
+* Added: caret-based selection of data points.
+* Added: toolbar for common functions (e.g. open, paste, save, copy).
 * Added: option to specify number of decimals used for output.
 * Added: zoom control (to navigator).
 * Added: statusbar now reflects mouse function.
