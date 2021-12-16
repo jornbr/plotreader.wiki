@@ -44,6 +44,16 @@ please use the [Issues](../issues) section.
 
 # Version history
 
+## 1.55 (November 19, 2010)
+* Improved data point centering: increased performance, selected area is visualized while mouse button is pressed, centering works on vector images.
+* Fixed scanning functionality (Windows XP SP1 and higher).
+* Various minor user interface tweaks.
+
+## 1.50 (November 3, 2010)
+* Added: automatic location of data point centers using a magic wand/flood fill algorithm.
+* Changed: updated user interface with more modern controls and icons.
+* Changed: PlotReader is now freeware.
+
 ## 1.40 (January 13, 2006)
 
 * Added: settings are remembered across runs (including: marker type/size, colors, text output settings).
