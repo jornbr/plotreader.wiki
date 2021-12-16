@@ -17,7 +17,7 @@ PlotReader is not a program that _automatically_ retrieves point coordinates by 
 
 Anyone who needs the (numeric) data coordinates from a plot, but does not have access to the original raw data. Scientific articles tend to show only plots, not data point coordinates. Now, anyone with access to such an article can easily obtain good estimates for the original data series.
 
-Originally, I developed PlotReader with applications in the field of theoretical biology in mind. In this field, one often depends on raw data from published experiments in order to calibrate models. PlotReader allows scientists to retrieve these data directly from figures published in articles and reports.
+Originally, I developed PlotReader with applications in the field of theoretical biology in mind. In this field, you often need raw data from published experiments in order to calibrate models. PlotReader allows scientists to retrieve these data directly from figures published in articles and reports.
 
 # Download PlotReader
 
