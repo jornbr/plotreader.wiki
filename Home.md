@@ -40,7 +40,7 @@ please use the [Issues](../issues) section.
 # Version history
 
 ## 1.56 (March 6, 2021)
-* Updated for latest .NET and Visual Studio 2019
+* Updated for latest .NET and Visual Studio 2019.
 
 ## 1.55 (November 19, 2010)
 * Improved data point centering: increased performance, selected area is visualized while mouse button is pressed, centering works on vector images.
