@@ -37,7 +37,7 @@ please use the [Issues](../issues) section.
 
 # Version history
 
-## 1.56 (March 6 2021)
+## 1.56 (March 6, 2021)
 * Updated for latest .NET and Visual Studio 2019
 
 ## 1.55 (November 19, 2010)
