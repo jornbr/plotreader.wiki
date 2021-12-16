@@ -1,6 +1,6 @@
 ![PlotReader screenshot](screenshot.png)
 
-# What is PlotReader?
+# About PlotReader
 
 PlotReader is a plot digitizer. It is a Windows program that enables you to retrieve data point coordinates from an image (scanned, photographed or other) that contains a plot. You simply open or paste a plot image in PlotReader, set two calibration points per axis, and click all points you want coordinates for. PlotReader will then calculate the original plot coordinates, and allows you to export these to file or clipboard.
 
@@ -15,13 +15,13 @@ PlotReader is a plot digitizer. It is a Windows program that enables you to retr
 
 PlotReader is not a program that _automatically_ retrieves point coordinates by processing an image; you manually click the points you need.
 
-# Who would use PlotReader?
+## Who would use PlotReader?
 
 Anyone who needs the (numeric) data coordinates from a plot, but does not have access to the original raw data. Scientific articles tend to show only plots, not data point coordinates. Now, anyone with access to such an article can easily obtain good estimates for the original data series.
 
 Originally, I developed PlotReader with applications in the field of theoretical biology in mind. In this field, you often need raw data from published experiments in order to calibrate models. PlotReader allows scientists to retrieve these data directly from figures published in articles and reports.
 
-# Download PlotReader
+# Download
 
 PlotReader is free. You can download the latest version [here](../releases).
 
