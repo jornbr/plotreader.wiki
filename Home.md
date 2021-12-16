@@ -41,6 +41,13 @@ experimentator.
 
 PlotReader is free. You can download the latest version [here](../releases).
 
+# Frequently Asked Questions
+
+* How do I obtain data from figures in PDF documents?
+  PlotReader cannot open PDF files directly. The best way to digitize a plot in PDF format is to open the file in Adobe Acrobat Reader or a comparable 
+  program, set the program to full screen and zoom in on the figure so it fills the window. Then press Alt-Print Screen to save a screenshot to the 
+  clipboard. You can then paste this image in PlotReader.
+
 # Support
 
 If you encounter bugs, or have any questions or comments regarding PlotReader, 
