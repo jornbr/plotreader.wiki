@@ -37,6 +37,10 @@ experiments, yet requires data series to test models. PlotReader allows
 scientists to obtain the raw data, without bothering the original 
 experimentator.
 
+# Download PlotReader
+
+PlotReader is free. You can download the latest version [here](../releases).
+
 # Support
 
 If you encounter bugs, or have any questions or comments regarding PlotReader, 
