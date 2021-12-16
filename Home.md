@@ -9,7 +9,7 @@ PlotReader is a plot digitizer. It is a Windows program that enables you to retr
 * PlotReader can zoom in on the image, with a maximum of 400%. This allows for highly accurate results.
 * PlotReader can deal with logarithmically scaled axes.
 * PlotReader can automatically locate the center of clicked data points, allowing fast data entry without requiring high user accuracy.
-Data point coordinates are exported to a text file or the clipboard. You have full control over number formatting and number separators. Thus, PlotReader output can be used by any data-processing program (e.g. Excel).
+* Data point coordinates are exported to a text file or the clipboard. You have full control over number formatting and number separators. Thus, PlotReader output can be used by any data-processing program (e.g. Excel).
 
 PlotReader is not a program that _automatically_ retrieves point coordinates by processing an image; you manually click the points you need.
 
